@@ -132,3 +132,11 @@ Version: `2.0.0`
 Author: **Alains11**
 
 Repository: [atelier-concept-website](https://github.com/Alains11/atelier-concept-website)
+
+## Development
+
+```sh
+pip install pytest flask
+python -m pytest tests/test_models_and_site.py tests/test_booking_flow.py -q
+pre-commit install  # optional: run hooks on commit
+```
